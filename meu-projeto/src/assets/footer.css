@@ -1,0 +1,19 @@
+.footer {
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+    height: 1.2rem;
+    border: solid black 2px;
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    margin-top: 10px;
+}
+
+.footer * {
+    margin: 0;
+    margin-left: 10px;
+}
+
+.footer a {
+    text-decoration: none;
+}

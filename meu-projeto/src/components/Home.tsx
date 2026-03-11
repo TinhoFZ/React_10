@@ -1,4 +1,16 @@
- // src/components/Home.jsx
+import Nav from './Nav.tsx';
+import Intro from './Intro.tsx';
+import Footer from './Footer.tsx';
+import Main from './Description.tsx';
+import Description from './Description.tsx';
+
 export default function Home() {
-   return <h2>Página Home</h2>;
- }
+  return (
+    <>
+      <Nav />
+      <Intro />
+      <Description />
+      <Footer />
+    </>
+  );
+}

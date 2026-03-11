@@ -1,21 +1,17 @@
-  // src/App.jsx
-  import { BrowserRouter, Routes, Route, Link } from "react-router-dom";
-  import Home from './components/Home'
-  import Sobre from '../src/components/Sobre'
-  import Contato from '../src/components/Contato'
-  import './assets/teste.css';
-  
-  export default function App() {
-    return (
-      <BrowserRouter>
-       <nav className="cont">
-         <Link to="/">Home</Link>  <Link to="/sobre">Sobre</Link>  <Link to="/contato">Contato</Link>
-       </nav>
-       <Routes>
-         <Route path="/" element={<Home />} />
-         <Route path="/sobre" element={<Sobre />} />
-         <Route path="/contato" element={<Contato />} />
-       </Routes>
-     </BrowserRouter>
-   );
- }
+// src/App.jsx
+import { BrowserRouter, Routes, Route } from "react-router-dom";
+import Home from './components/Home'
+import Sobre from './components/About'
+import Contato from './components/Contact'
+
+export default function App() {
+  return (
+    <BrowserRouter>
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/about" element={<Sobre />} />
+        <Route path="/contact" element={<Contato />} />
+      </Routes>
+    </BrowserRouter>
+  );
+}
